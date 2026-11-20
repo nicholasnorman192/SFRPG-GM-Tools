@@ -1,0 +1,40 @@
+{
+  // See https://go.microsoft.com/fwlink/?LinkId=733558
+  "version": "2.0.0",
+  "configurations": [
+    {
+      "name": "DmTools.Api Debug",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/DmTools.Api/DmTools.Api.csproj"
+    },
+    {
+      "name": "ng serve",
+      "type": "chrome",
+      "request": "launch",
+      "preLaunchTask": "npm: start",
+      "url": "https://localhost:4200/",
+      "cwd": "${workspaceFolder}/dm-tools-web",
+      "webRoot": "${workspaceFolder}/dm-tools-web"
+    },
+    {
+      "name": "ng test",
+      "type": "chrome",
+      "request": "launch",
+      "preLaunchTask": "npm: test",
+      "url": "http://localhost:9876/debug.html",
+      "cwd": "${workspaceFolder}/dm-tools-web",
+      "webRoot": "${workspaceFolder}/dm-tools-web"
+    },
+  ],
+  "compounds": [
+    {
+      "name": "dev",
+      "configurations": [
+        "DmTools.Api Debug",
+        "ng serve"
+      ],
+      "stopAll": true
+    }
+  ]
+}

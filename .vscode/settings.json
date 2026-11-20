@@ -1,0 +1,23 @@
+{
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/bower_components": true,
+        "**/.angular/cache": true,
+        "**/builds": true,
+        "**/obj": true,
+        "**/bin": true
+    },
+    "files.exclude": {
+        "**/bin": true,
+        "**/node_modules": true,
+        "**/.angular/cache": true,
+        "**/obj": true
+    },
+    "explorer.autoRevealExclude": {
+        "**/bin": true,
+        "**/obj": true,
+        "**/.angular/cache": true
+    },
+    "omnisharp.projectFilesExcludePattern": "**/node_modules/**,**/.git/**,**/bower_components/**, **/bin/**, **/obj/**"
+}
