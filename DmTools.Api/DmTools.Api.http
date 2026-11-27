@@ -1,8 +1,5 @@
 @DmTools.Api_HostAddress = https://localhost:5001
 
-GET {{DmTools.Api_HostAddress}}/openapi/v1.json
-Accept: application/json
-
 ###
 
 GET {{DmTools.Api_HostAddress}}/api/weatherforecast/

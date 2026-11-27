@@ -1,0 +1,31 @@
+using DmTools.Api.Infrastructure;
+using Microsoft.AspNetCore.Mvc;
+
+namespace DmTools.Api;
+
+public static class DependencyInjection
+{
+	public static void AddWebServices(this IHostApplicationBuilder builder)
+	{
+		builder.Services.AddDatabaseDeveloperPageExceptionFilter();
+
+		builder.Services.AddHttpContextAccessor();
+
+		builder.Services.AddExceptionHandler<ProblemDetailsExceptionHandler>();
+
+		builder.Services.Configure<ApiBehaviorOptions>(options =>
+			options.SuppressModelStateInvalidFilter = true);
+
+		builder.Services.AddEndpointsApiExplorer();
+
+		builder.Services.AddControllers(o => o.Conventions.Add(new ApiPrefixConvention("api")));
+
+		builder.Services.AddOpenApi(options =>
+		{
+			options.AddOperationTransformer<ApiExceptionOperationTransformer>();
+		});
+
+		builder.Services.AddCors();
+
+	}
+}

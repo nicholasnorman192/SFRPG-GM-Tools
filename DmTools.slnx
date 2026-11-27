@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DmTools.Api/DmTools.Api.csproj" Id="1e0fc21e-9665-4a29-ae8c-6e779a368b4f" />
+  <Project Path="DmTools.Application/DmTools.Application.csproj" Id="0fe37c88-465d-4e81-868c-6e0ba67d544d" />
+  <Project Path="DmTools.Core/DmTools.Core.csproj" Id="9cbb794b-d609-4f24-98fb-902c54cbd404" />
+  <Project Path="DmTools.Data/DmTools.Data.csproj" Id="74e81b10-63ce-43eb-8a2b-096688bf4e5a" />
+  <Project Path="DmTools.Shared/DmTools.Shared.csproj" Id="64b0d0de-fe9c-40df-a9ad-e5c741f57b2f" />
+</Solution>

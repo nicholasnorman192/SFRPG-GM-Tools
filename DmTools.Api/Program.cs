@@ -1,12 +1,15 @@
 using DmTools.Api;
+using DmTools.Application;
+using DmTools.Core;
+using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.AddServiceDefaults();
 
-builder.Services.AddControllers(o => o.Conventions.Add(new ApiPrefixConvention("api")));
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
+builder.AddApplicationServices();
+builder.AddWebServices();
 
 builder.Services.AddCors(options =>
 {
@@ -20,20 +23,30 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
-app.UseDefaultFiles();
-app.MapStaticAssets();
-
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi();
+	app.MapHealthChecks("/health");
+
+	// Only health checks tagged with the "live" tag must pass for app to be considered alive
+	app.MapHealthChecks("/alive", new HealthCheckOptions
+	{
+		Predicate = r => r.Tags.Contains("live")
+	});
+}
+else
+{
+	app.UseHsts();
 }
 
 app.UseHttpsRedirection();
-
 app.UseCors("Angular");
+app.UseFileServer();
 
-app.UseAuthorization();
+app.MapOpenApi();
+
+//app.MapEndpoints(typeof(Program).Assembly);
 app.MapControllers();
+
+app.MapFallbackToFile("index.html");
 
 app.Run();

@@ -1,4 +1,4 @@
-namespace DmTools.Api.Models;
+namespace DmTools.Data.WeatherForecasts.Queries.GetWeatherForecasts;
 
 public class WeatherForecast
 {
