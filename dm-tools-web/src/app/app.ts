@@ -1,29 +1,14 @@
-import { HttpClient } from '@angular/common/http';
-import { Component, inject, OnInit, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
-interface WeatherForecast {
-  date: string;
-  temperatureC: number;
-  temperatureF: number;
-  summary: string;
-}
+import { AppModule } from './app.module';
+import { NavHeaderComponent } from './core/layout/nav-header/nav-header';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [AppModule, NavHeaderComponent, RouterOutlet],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
-
-export class App implements OnInit {
-  private http = inject(HttpClient);
-  forecasts = signal<WeatherForecast[]>([]);
-
+export class AppComponent {
   protected readonly title = signal('dm-tools-web');
-
-  ngOnInit() {
-    this.http.get<WeatherForecast[]>('api/WeatherForecast')
-      .subscribe(results => this.forecasts.set(results));
-  }
 }

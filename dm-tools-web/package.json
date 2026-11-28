@@ -3,14 +3,16 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
+    "prestart": "npm run generate-api",
     "start": "run-script-os",
+    "start:windows": "ng serve --port %PORT%",
+    "start:default": "ng serve --port $PORT",
+    "prebuild": "npm run generate-api",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "prestart": "node aspnetcore-https",
-    "start:windows": "ng serve --ssl --ssl-cert \"%APPDATA%\\ASP.NET\\https\\%npm_package_name%.pem\" --ssl-key \"%APPDATA%\\ASP.NET\\https\\%npm_package_name%.key\" --host=127.0.0.1",
-    "start:default": "ng serve --ssl --ssl-cert \"$HOME/.aspnet/https/${npm_package_name}.pem\" --ssl-key \"$HOME/.aspnet/https/${npm_package_name}.key\" --host=127.0.0.1",
-    "lint": "ng lint"
+    "lint": "ng lint",
+    "generate-api": "nswag run /runtime:Net110"
   },
   "private": true,
   "packageManager": "npm@11.19.0",
@@ -21,7 +23,8 @@
     "@angular/forms": "^22.3.0",
     "@angular/platform-browser": "^22.3.0",
     "@angular/router": "^22.3.0",
-    "run-script-os": "*",
+    "bootstrap": "^5.3.9",
+    "run-script-os": "1.1.6",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
