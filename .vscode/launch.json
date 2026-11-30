@@ -13,7 +13,7 @@
       "type": "chrome",
       "request": "launch",
       "preLaunchTask": "npm: start",
-      "url": "https://localhost:4200/",
+      "url": "http://localhost:4200/",
       "cwd": "${workspaceFolder}/dm-tools-web",
       "webRoot": "${workspaceFolder}/dm-tools-web"
     },

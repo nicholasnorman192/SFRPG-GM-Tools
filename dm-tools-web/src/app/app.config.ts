@@ -3,6 +3,7 @@ import { APP_ID, ApplicationConfig, provideBrowserGlobalErrorListeners } from '@
 import { provideRouter } from '@angular/router';
 
 import { routes } from './app.routes';
+import { API_BASE_URL } from './web-api-client';
 
 export function getApiBaseUrl(): string {
   const url = document.getElementsByTagName('base')[0].href;
@@ -15,6 +16,6 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes),
     provideHttpClient(withXhr(), withInterceptorsFromDi()),
     { provide: APP_ID, useValue: 'ng-cli-universal' },
-    // { provide: API_BASE_URL, useFactory: getApiBaseUrl, deps: [] },
+    { provide: API_BASE_URL, useFactory: getApiBaseUrl, deps: [] },
   ],
 };
