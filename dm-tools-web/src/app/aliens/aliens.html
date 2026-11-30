@@ -1,1 +1,28 @@
-<p>aliens works!</p>
+<div class="container-fluid">
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>CR</th>
+                <th>Type</th>
+                <th>Environment</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (alien of aliens; track alien.name) {
+            <tr>
+                <td>
+                    @if (alien.link) {
+                    <a [href]="'https://aonsrd.com/' + (alien.link ?? '')" target="_blank">{{ alien.name }}</a>
+                    } @else {
+                    <span>{{ alien.name }} (link unavailable)</span>
+                    }
+                </td>
+                <td>{{ alien.cr }}</td>
+                <td>{{ alien.type }}</td>
+                <td>{{ alien.environment }}</td>
+            </tr>
+            }
+        </tbody>
+    </table>
+</div>
