@@ -4,7 +4,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace DmTools.Api.Controllers;
 
-[Route("api/[controller]")]
+[Route("[controller]")]
 [ApiController]
 public class WeatherForecastsController : ControllerBase
 {
@@ -14,10 +14,10 @@ public class WeatherForecastsController : ControllerBase
 			"Warm", "Balmy", "Hot", "Sweltering", "Scorching"
 	];
 
-	[HttpGet("/")]
+	[HttpGet(Name = "GetWeatherForecasts")]
 	[EndpointSummary("Get Weather Forecasts")]
 	[EndpointDescription("Retrieves a list of weather forecasts for the next few days.")]
-	public IActionResult Get()
+	public ActionResult<IEnumerable<WeatherForecast>> Get()
 	{
 		var forecasts = Enumerable.Range(1, 5).Select(index => new WeatherForecast
 		{
