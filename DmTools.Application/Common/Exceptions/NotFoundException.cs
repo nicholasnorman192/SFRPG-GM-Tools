@@ -1,4 +1,4 @@
-﻿namespace DmTools.Core.Common.Exceptions
+﻿namespace DmTools.Application.Common.Exceptions
 {
 	public class NotFoundException : Exception
 	{

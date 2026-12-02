@@ -3,5 +3,7 @@
   <Project Path="DmTools.Application/DmTools.Application.csproj" Id="0fe37c88-465d-4e81-868c-6e0ba67d544d" />
   <Project Path="DmTools.Core/DmTools.Core.csproj" Id="9cbb794b-d609-4f24-98fb-902c54cbd404" />
   <Project Path="DmTools.Data/DmTools.Data.csproj" Id="74e81b10-63ce-43eb-8a2b-096688bf4e5a" />
+  <Project Path="DmTools.DbInfrastructure/DmTools.DbInfrastructure.csproj" Id="32b2cd17-b230-42be-afb2-3255265cf3b7" />
+  <Project Path="DmTools.Repository/DmTools.Repository.csproj" Id="e1a5798d-7a4e-4780-a026-a40d339d88ef" />
   <Project Path="DmTools.Shared/DmTools.Shared.csproj" Id="64b0d0de-fe9c-40df-a9ad-e5c741f57b2f" />
 </Solution>

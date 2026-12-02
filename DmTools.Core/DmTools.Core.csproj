@@ -17,9 +17,4 @@
     <PackageReference Include="Microsoft.Extensions.ServiceDiscovery" Version="11.0.1" />
   </ItemGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\DmTools.Data\DmTools.Data.csproj" />
-    <ProjectReference Include="..\DmTools.Shared\DmTools.Shared.csproj" />
-  </ItemGroup>
-
 </Project>

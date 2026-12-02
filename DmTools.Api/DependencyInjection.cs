@@ -26,6 +26,5 @@ public static class DependencyInjection
 		});
 
 		builder.Services.AddCors();
-
 	}
 }

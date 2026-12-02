@@ -1,6 +1,6 @@
 ﻿using FluentValidation.Results;
 
-namespace DmTools.Core.Common.Exceptions;
+namespace DmTools.Application.Common.Exceptions;
 
 public class ValidationException : Exception
 {

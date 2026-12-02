@@ -21,6 +21,7 @@
   <ItemGroup>
     <ProjectReference Include="..\DmTools.Application\DmTools.Application.csproj" />
     <ProjectReference Include="..\DmTools.Core\DmTools.Core.csproj" />
+    <ProjectReference Include="..\DmTools.DbInfrastructure\DmTools.DbInfrastructure.csproj" />
   </ItemGroup>
 
 </Project>

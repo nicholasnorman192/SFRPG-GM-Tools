@@ -1,6 +1,8 @@
 using DmTools.Api;
 using DmTools.Application;
 using DmTools.Core;
+using DmTools.DbInfrastructure;
+using DmTools.DbInfrastructure.Database;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -9,6 +11,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.AddServiceDefaults();
 
 builder.AddApplicationServices();
+builder.AddDbInfrastructureServices();
 builder.AddWebServices();
 
 builder.Services.AddCors(options =>
@@ -25,6 +28,7 @@ var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
 {
+	await app.InitialiseDatabaseAsync();
 	app.MapHealthChecks("/health");
 
 	// Only health checks tagged with the "live" tag must pass for app to be considered alive
