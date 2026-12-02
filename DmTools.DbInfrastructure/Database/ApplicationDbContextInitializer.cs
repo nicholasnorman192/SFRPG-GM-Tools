@@ -89,7 +89,7 @@ public class ApplicationDbContextInitialiser
 						 && t.IsAssignableTo(typeof(ISeeder)));
 
 		foreach (var type in seeders) {
-			var task = (Task)type.GetMethod(nameof(ISeeder.TrySeedAsync))!.Invoke(type, [_logger, _context ])!;
+			var task = (Task)type.GetMethod(nameof(ISeeder.TrySeedAsync))!.Invoke(type, [_logger, _context, CancellationToken.None ])!;
 			await task;
 		}
 	}

@@ -297,28 +297,28 @@
     "name": "Assassins, Deadeye",
     "cr": "14",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Deadeye&Family=Assassins"
   },
   {
     "name": "Assassins, Masked Assassin",
     "cr": "5",
     "type": "humanoid (worlanisi)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Masked%20Assassin&Family=Assassins"
   },
   {
     "name": "Assassins, Specter",
     "cr": "18",
     "type": "humanoid (hadrogaan)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Specter&Family=Assassins"
   },
   {
     "name": "Assassins, Viper",
     "cr": "9",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Viper&Family=Assassins"
   },
   {
@@ -535,28 +535,28 @@
     "name": "Bounty Hunters, Bounty Hunter",
     "cr": "10",
     "type": "humanoid (pahtra)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Bounty%20Hunter&Family=Bounty%20Hunters"
   },
   {
     "name": "Bounty Hunters, Notorious Bounty Hunter",
     "cr": "14",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Notorious%20Bounty%20Hunter&Family=Bounty%20Hunters"
   },
   {
     "name": "Bounty Hunters, Recovery Agent",
     "cr": "6",
     "type": "humanoid (maraquoi)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Recovery%20Agent&Family=Bounty%20Hunters"
   },
   {
     "name": "Bounty Hunters, Skip Tracer",
     "cr": "1",
     "type": "humanoid (kobold)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Skip%20Tracer&Family=Bounty%20Hunters"
   },
   {
@@ -654,28 +654,28 @@
     "name": "Celebrities, Influencer",
     "cr": "7",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Influencer&Family=Celebrities"
   },
   {
     "name": "Celebrities, Performer",
     "cr": "4",
     "type": "aberration (plantlike)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Performer&Family=Celebrities"
   },
   {
     "name": "Celebrities, Streamer",
     "cr": "2",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Streamer&Family=Celebrities"
   },
   {
     "name": "Celebrities, Vidgamer",
     "cr": "3",
     "type": "reptilian humanoid (kobold)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Vidgamer&Family=Celebrities"
   },
   {
@@ -703,28 +703,28 @@
     "name": "Charlatans, Con Artist",
     "cr": "1/2",
     "type": "humanoid (vlaka)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Con%20Artist&Family=Charlatans"
   },
   {
     "name": "Charlatans, False Prophet",
     "cr": "8",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=False%20Prophet&Family=Charlatans"
   },
   {
     "name": "Charlatans, Grifter",
     "cr": "2",
     "type": "humanoid (worlanisi)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Grifter&Family=Charlatans"
   },
   {
     "name": "Charlatans, Impostor",
     "cr": "6",
     "type": "aberration (shapechanger)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Impostor&Family=Charlatans"
   },
   {
@@ -878,21 +878,21 @@
     "name": "Cultists, Cult Initiate",
     "cr": "4",
     "type": "humanoid (human)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Cult%20Initiate&Family=Cultists"
   },
   {
     "name": "Cultists, Cult Killer",
     "cr": "6",
     "type": "humanoid (lashunta)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Cult%20Killer&Family=Cultists"
   },
   {
     "name": "Cultists, Cult Leader",
     "cr": "8",
     "type": "humanoid (shirren)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Cult%20Leader&Family=Cultists"
   },
   {
@@ -1221,49 +1221,49 @@
     "name": "Diplomats, Emissary",
     "cr": "3",
     "type": "humanoid (pahtra)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Emissary&Family=Diplomats"
   },
   {
     "name": "Diplomats, Pact Worlds Delegate",
     "cr": "6",
     "type": "plant",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Pact%20Worlds%20Delegate&Family=Diplomats"
   },
   {
     "name": "Diplomats, Plenipotentiary",
     "cr": "11",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Plenipotentiary&Family=Diplomats"
   },
   {
     "name": "Diplomats, Religious Peacekeeper",
     "cr": "7",
     "type": "humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Religious%20Peacekeeper&Family=Diplomats"
   },
   {
     "name": "Directive 9 Operatives, Directive 9 Assassin",
     "cr": "9",
     "type": "humanoid (vesk)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Directive%209%20Assassin&Family=Directive%209%20Operatives"
   },
   {
     "name": "Directive 9 Operatives, Directive 9 Handler",
     "cr": "6",
     "type": "humanoid (vesk)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Directive%209%20Handler&Family=Directive%209%20Operatives"
   },
   {
     "name": "Directive 9 Operatives, Directive 9 Muscle",
     "cr": "3",
     "type": "humanoid (vesk)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Directive%209%20Muscle&Family=Directive%209%20Operatives"
   },
   {
@@ -1354,7 +1354,7 @@
     "name": "Drakogor, Gorged Drakogor",
     "cr": "22",
     "type": "magical beast (colossus)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Gorged%20Drakogor&Family=Drakogor"
   },
   {
@@ -1368,28 +1368,28 @@
     "name": "Drift Architects, Analyist",
     "cr": "1",
     "type": "humanoid (ysoki)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Analyist&Family=Drift%20Architects"
   },
   {
     "name": "Drift Architects, Interfacer",
     "cr": "4",
     "type": "humanoid (verthani)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Interfacer&Family=Drift%20Architects"
   },
   {
     "name": "Drift Architects, Luminary",
     "cr": "12",
     "type": "construct (technological)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Luminary&Family=Drift%20Architects"
   },
   {
     "name": "Drift Architects, Programmer",
     "cr": "8",
     "type": "humanoid (android)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Programmer&Family=Drift%20Architects"
   },
   {
@@ -1627,28 +1627,28 @@
     "name": "Emergency Workers, Elite Rescuer",
     "cr": "10",
     "type": "humanoid (vlaka)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Elite%20Rescuer&Family=Emergency%20Workers"
   },
   {
     "name": "Emergency Workers, Enercopter Pilot",
     "cr": "9",
     "type": "humanoid (worlanisi)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Enercopter%20Pilot&Family=Emergency%20Workers"
   },
   {
     "name": "Emergency Workers, Hazard Professional",
     "cr": "6",
     "type": "humanoid (ryphorian)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Hazard%20Professional&Family=Emergency%20Workers"
   },
   {
     "name": "Emergency Workers, Hazard Response Crew",
     "cr": "3",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Hazard%20Response%20Crew&Family=Emergency%20Workers"
   },
   {
@@ -1830,28 +1830,28 @@
     "name": "Former Military, Combat Medic",
     "cr": "3",
     "type": "humanoid (hadrogaan)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Combat%20Medic&Family=Former%20Military"
   },
   {
     "name": "Former Military, Officer",
     "cr": "12",
     "type": "humanoid (worlanisi)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Officer&Family=Former%20Military"
   },
   {
     "name": "Former Military, Quartermaster",
     "cr": "8",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Quartermaster&Family=Former%20Military"
   },
   {
     "name": "Former Military, Spec-ops Veteran",
     "cr": "16",
     "type": "aberration (shapechanger)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Spec-ops%20Veteran&Family=Former%20Military"
   },
   {
@@ -1893,21 +1893,21 @@
     "name": "Free Captains, Free Captain",
     "cr": "4",
     "type": "humanoid (kasatha)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Free%20Captain&Family=Free%20Captains"
   },
   {
     "name": "Free Captains, Pirate Lord",
     "cr": "7",
     "type": "humanoid (vesk)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Pirate%20Lord&Family=Free%20Captains"
   },
   {
     "name": "Free Captains, Space Pirate",
     "cr": "1",
     "type": "humanoid (human)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Space%20Pirate&Family=Free%20Captains"
   },
   {
@@ -2299,28 +2299,28 @@
     "name": "Guides, Captains Club Guide",
     "cr": "13",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Captains%20Club%20Guide&Family=Guides"
   },
   {
     "name": "Guides, Courier",
     "cr": "7",
     "type": "humanoid (ryphorian)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Courier&Family=Guides"
   },
   {
     "name": "Guides, Personal Concierge",
     "cr": "3",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Personal%20Concierge&Family=Guides"
   },
   {
     "name": "Guides, Stowalong",
     "cr": "9",
     "type": "humanoid (worlanisi)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Stowalong&Family=Guides"
   },
   {
@@ -2425,21 +2425,21 @@
     "name": "Hellknights, Hellknight Armiger",
     "cr": "5",
     "type": "humanoid (lashunta)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Hellknight%20Armiger&Family=Hellknights"
   },
   {
     "name": "Hellknights, Hellknight Commander",
     "cr": "10",
     "type": "humanoid (human)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Hellknight%20Commander&Family=Hellknights"
   },
   {
     "name": "Hellknights, Hellknight Signifier",
     "cr": "7",
     "type": "humanoid (human)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Hellknight%20Signifier&Family=Hellknights"
   },
   {
@@ -2698,56 +2698,56 @@
     "name": "Infiltrators, Double Agent",
     "cr": "8",
     "type": "humanoid (kobold)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Double%20Agent&Family=Infiltrators"
   },
   {
     "name": "Infiltrators, Hacker",
     "cr": "5",
     "type": "construct (technological)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Hacker&Family=Infiltrators"
   },
   {
     "name": "Infiltrators, Shapeshifter",
     "cr": "11",
     "type": "aberration (shapechanger)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Shapeshifter&Family=Infiltrators"
   },
   {
     "name": "Infiltrators, Spy",
     "cr": "14",
     "type": "aberration",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Spy&Family=Infiltrators"
   },
   {
     "name": "Investigators, Conspiracist",
     "cr": "1",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Conspiracist&Family=Investigators"
   },
   {
     "name": "Investigators, Detective",
     "cr": "7",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Detective&Family=Investigators"
   },
   {
     "name": "Investigators, Paranormal Investigator",
     "cr": "10",
     "type": "humanoid (hadrogaan)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Paranormal%20Investigator&Family=Investigators"
   },
   {
     "name": "Investigators, Psychic Seer",
     "cr": "4",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Psychic%20Seer&Family=Investigators"
   },
   {
@@ -3321,28 +3321,28 @@
     "name": "Medical Staff, Emt",
     "cr": "3",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Emt&Family=Medical%20Staff"
   },
   {
     "name": "Medical Staff, Physician",
     "cr": "6",
     "type": "humanoid (maraquoi)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Physician&Family=Medical%20Staff"
   },
   {
     "name": "Medical Staff, Psychic Healer",
     "cr": "9",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Psychic%20Healer&Family=Medical%20Staff"
   },
   {
     "name": "Medical Staff, Special Forces Medic",
     "cr": "13",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Special%20Forces%20Medic&Family=Medical%20Staff"
   },
   {
@@ -3384,21 +3384,21 @@
     "name": "Mercenaries, Mercenary Commando",
     "cr": "10",
     "type": "humanoid (lashunta)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Mercenary%20Commando&Family=Mercenaries"
   },
   {
     "name": "Mercenaries, Mercenary Rookie",
     "cr": "6",
     "type": "humanoid (vesk)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Mercenary%20Rookie&Family=Mercenaries"
   },
   {
     "name": "Mercenaries, Mercenary Technomancer",
     "cr": "8",
     "type": "humanoid (ysoki)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Mercenary%20Technomancer&Family=Mercenaries"
   },
   {
@@ -4077,7 +4077,7 @@
     "name": "Program Creature, Lurking Spyware",
     "cr": "10",
     "type": "animal (aquatic, technological)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Lurking%20Spyware&Family=Program%20Creature"
   },
   {
@@ -4378,28 +4378,28 @@
     "name": "Religious Figures, Champion",
     "cr": "14",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Champion&Family=Religious%20Figures"
   },
   {
     "name": "Religious Figures, Divine Avatar",
     "cr": "20",
     "type": "humanoid (vlaka)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Divine%20Avatar&Family=Religious%20Figures"
   },
   {
     "name": "Religious Figures, Excommunicant",
     "cr": "4",
     "type": "humanoid (ryphorian)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Excommunicant&Family=Religious%20Figures"
   },
   {
     "name": "Religious Figures, Prophet",
     "cr": "8",
     "type": "aberration",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Prophet&Family=Religious%20Figures"
   },
   {
@@ -4462,7 +4462,7 @@
     "name": "Rift Stinger",
     "cr": "19",
     "type": "construct (technological)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Rift%20Stinger&Family=None"
   },
   {
@@ -4665,28 +4665,28 @@
     "name": "Scholars, Field Biologist",
     "cr": "7",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Field%20Biologist&Family=Scholars"
   },
   {
     "name": "Scholars, Postgrad Student",
     "cr": "1",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Postgrad%20Student&Family=Scholars"
   },
   {
     "name": "Scholars, Scholar Of Magic",
     "cr": "11",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Scholar%20Of%20Magic&Family=Scholars"
   },
   {
     "name": "Scholars, Subject Expert",
     "cr": "5",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Subject%20Expert&Family=Scholars"
   },
   {
@@ -4721,21 +4721,21 @@
     "name": "Security Forces, Detective",
     "cr": "5",
     "type": "humanoid (shirren)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Detective&Family=Security%20Forces"
   },
   {
     "name": "Security Forces, Security Guard",
     "cr": "1",
     "type": "humanoid (human)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Security%20Guard&Family=Security%20Forces"
   },
   {
     "name": "Security Forces, Security Specialist",
     "cr": "3",
     "type": "humanoid (android)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Security%20Specialist&Family=Security%20Forces"
   },
   {
@@ -5106,28 +5106,28 @@
     "name": "Sports Figures, Battleflower Master",
     "cr": "16",
     "type": "humanoid (ryphorian)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Battleflower%20Master&Family=Sports%20Figures"
   },
   {
     "name": "Sports Figures, Brutaris Lock-back",
     "cr": "10",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Brutaris%20Lock-back&Family=Sports%20Figures"
   },
   {
     "name": "Sports Figures, Magical Duelist",
     "cr": "6",
     "type": "magical beast",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Magical%20Duelist&Family=Sports%20Figures"
   },
   {
     "name": "Sports Figures, Parabolas Revivalist",
     "cr": "2",
     "type": "humanoid (shimreen)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Parabolas%20Revivalist&Family=Sports%20Figures"
   },
   {
@@ -5386,28 +5386,28 @@
     "name": "Stewards, Constable",
     "cr": "7",
     "type": "humanoid (aquatic)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Constable&Family=Stewards"
   },
   {
     "name": "Stewards, Data Analyst",
     "cr": "5",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Data%20Analyst&Family=Stewards"
   },
   {
     "name": "Stewards, Ops Infiltrator",
     "cr": "15",
     "type": "humanoid (ryphorian)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Ops%20Infiltrator&Family=Stewards"
   },
   {
     "name": "Stewards, Overwatch Captain",
     "cr": "10",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Overwatch%20Captain&Family=Stewards"
   },
   {
@@ -5435,21 +5435,21 @@
     "name": "Street Gangs, Gang Machinist",
     "cr": "3",
     "type": "humanoid (android)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Gang%20Machinist&Family=Street%20Gangs"
   },
   {
     "name": "Street Gangs, Gang Pusher",
     "cr": "2",
     "type": "humanoid (ysoki)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Gang%20Pusher&Family=Street%20Gangs"
   },
   {
     "name": "Street Gangs, Gang Tough",
     "cr": "1/2",
     "type": "humanoid (human)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Gang%20Tough&Family=Street%20Gangs"
   },
   {
@@ -5498,28 +5498,28 @@
     "name": "Survivalists, Career Ranger",
     "cr": "3",
     "type": "humanoid (kobold)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Career%20Ranger&Family=Survivalists"
   },
   {
     "name": "Survivalists, Mysterious Hermit",
     "cr": "14",
     "type": "aberration (shapechanger)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Mysterious%20Hermit&Family=Survivalists"
   },
   {
     "name": "Survivalists, Off-gridder",
     "cr": "1/2",
     "type": "humanoid (ryphorian)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Off-gridder&Family=Survivalists"
   },
   {
     "name": "Survivalists, Trophy Hunter",
     "cr": "9",
     "type": "humanoid (pahtra)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Trophy%20Hunter&Family=Survivalists"
   },
   {
@@ -5568,7 +5568,7 @@
     "name": "Syngnathrix, Deep Mage Apprentice",
     "cr": "1/2",
     "type": "Monstrous humanoid (aquatic)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Deep%20Mage%20Apprentice&Family=Syngnathrix"
   },
   {
@@ -5855,28 +5855,28 @@
     "name": "Thieves, Mugger",
     "cr": "6",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Mugger&Family=Thieves"
   },
   {
     "name": "Thieves, Phantom Thief",
     "cr": "15",
     "type": "humanoid (pahtra)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Phantom%20Thief&Family=Thieves"
   },
   {
     "name": "Thieves, Pickpocket",
     "cr": "1",
     "type": "humanoid (kobold)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Pickpocket&Family=Thieves"
   },
   {
     "name": "Thieves, Safecracker",
     "cr": "10",
     "type": "plant",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Safecracker&Family=Thieves"
   },
   {
@@ -6009,28 +6009,28 @@
     "name": "Tyrants, Colveare Hierarch",
     "cr": "14",
     "type": "monstrous humanoid",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Colveare%20Hierarch&Family=Tyrants"
   },
   {
     "name": "Tyrants, Fortunate Warlord",
     "cr": "11",
     "type": "humanoid (worlanisi)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Fortunate%20Warlord&Family=Tyrants"
   },
   {
     "name": "Tyrants, Singularity Accelerationist",
     "cr": "7",
     "type": "construct (technological)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Singularity%20Accelerationist&Family=Tyrants"
   },
   {
     "name": "Tyrants, Underworld Mastermind",
     "cr": "19",
     "type": "aberration (shapechanger)",
-    "environment": "&mdash;",
+    "environment": "any",
     "link": "https://www.aonsrd.com/AlienDisplay.aspx?ItemName=Underworld%20Mastermind&Family=Tyrants"
   },
   {

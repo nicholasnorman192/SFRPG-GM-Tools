@@ -5,5 +5,5 @@ namespace DmTools.DbInfrastructure.Common.Interfaces;
 
 public interface ISeeder
 {
-	Task TrySeedAsync(ILogger<ApplicationDbContextInitialiser> logger, ApplicationDbContext context, CancellationToken cancellationToken = default);
+	static abstract Task TrySeedAsync(ILogger<ApplicationDbContextInitialiser> logger, ApplicationDbContext context, CancellationToken cancellationToken = default);
 }
