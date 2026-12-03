@@ -9,10 +9,7 @@
   <ItemGroup>
     <ProjectReference Include="..\DmTools.Data\DmTools.Data.csproj" />
     <ProjectReference Include="..\DmTools.DbInfrastructure\DmTools.DbInfrastructure.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Aliens\Queries\" />
+    <ProjectReference Include="..\DmTools.Shared\DmTools.Shared.csproj" />
   </ItemGroup>
 
 </Project>
