@@ -12,6 +12,7 @@ builder.AddServiceDefaults();
 
 builder.AddApplicationServices();
 builder.AddDbInfrastructureServices();
+builder.AddCoreServices();
 builder.AddWebServices();
 
 builder.Services.AddCors(options =>

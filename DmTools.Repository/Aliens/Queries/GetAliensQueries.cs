@@ -10,7 +10,7 @@ public class GetAliensQueries(IApplicationDbContext applicationDbContext) : IGet
 {
 	private readonly IApplicationDbContext applicationDbContext = applicationDbContext;
 
-	public IQueryable<Alien> GetAliens(string name, int[]? crs, string? type, string? environment, int offset, int limit)
+	public IQueryable<Alien> GetAliens(string? name, int[]? crs, string? type, string? environment, int offset, int limit)
 	{
 		IQueryable<Alien> query = applicationDbContext.Aliens.AsNoTracking();
 

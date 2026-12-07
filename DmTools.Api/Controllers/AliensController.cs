@@ -1,5 +1,6 @@
 ﻿using Ardalis.GuardClauses;
 using DmTools.Core.Aliens.Interfaces;
+using DmTools.Core.Aliens.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace DmTools.Api.Controllers;
@@ -20,7 +21,8 @@ public class AliensController : ControllerBase
 	[HttpGet(Name = "GetAliens")]
 	[EndpointSummary("Get Aliens")]
 	[EndpointDescription("Retrieves a list of aliens from the SFSRD.")]
-	public async Task<IActionResult> Get(string name, string cr, string type, string environment, int offset, int limit)
+	[ProducesResponseType<List<AlienDto>>(StatusCodes.Status200OK)]
+	public async Task<IActionResult> Get(string? name, string? cr, string? type, string? environment, int offset, int limit)
 	{
 		Guard.Against.NegativeOrZero(limit, nameof(limit));
 		Guard.Against.Negative(offset, nameof(offset));

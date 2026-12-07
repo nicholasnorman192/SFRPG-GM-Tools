@@ -9,7 +9,7 @@
             </tr>
         </thead>
         <tbody>
-            @for (alien of aliens; track alien.name) {
+            @for (alien of aliensService.aliens(); track alien.name) {
             <tr>
                 <td>
                     @if (alien.link) {
@@ -18,9 +18,9 @@
                     <span>{{ alien.name }} (link unavailable)</span>
                     }
                 </td>
-                <td>{{ alien.cr }}</td>
-                <td>{{ alien.type }}</td>
-                <td>{{ alien.environment }}</td>
+                <td>{{ alien.crDisplay ?? '' }}</td>
+                <td>{{ alien.type ?? '' }}</td>
+                <td>{{ alien.environment ?? 'any' }}</td>
             </tr>
             }
         </tbody>

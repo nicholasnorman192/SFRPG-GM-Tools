@@ -18,7 +18,7 @@ public class GetAliensServices : IGetAliensServices
 		this.mapper = mapper;
 	}
 
-	public Task<List<AlienDto>> GetAliensAsync(string name, string cr, string type, string environment, int offset, int limit)
+	public Task<List<AlienDto>> GetAliensAsync(string? name, string? cr, string? type, string? environment, int offset, int limit)
 	{
 		List<int>? crs = ParseCrs(cr);
 
@@ -27,7 +27,7 @@ public class GetAliensServices : IGetAliensServices
 		return aliens.ProjectTo<AlienDto>(mapper.ConfigurationProvider).ToListAsync();
 	}
 
-	private static List<int>? ParseCrs(string cr)
+	private static List<int>? ParseCrs(string? cr)
 	{
 		List<int>? crs = null;
 
