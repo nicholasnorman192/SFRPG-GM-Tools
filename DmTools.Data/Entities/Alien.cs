@@ -16,11 +16,4 @@ public class Alien : BaseEntity
 
 	// Database-computed, read-only. For ORDER BY and range queries.
 	public double? CrValue { get; private set; }
-
-	[NotMapped]
-	public string? CrDisplay => CrNumerator is null
-		? null
-		: CrDenominator == 1
-			? CrNumerator.ToString()
-			: $"{CrNumerator}/{CrDenominator}";
 }

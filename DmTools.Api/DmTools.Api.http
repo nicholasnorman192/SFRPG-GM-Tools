@@ -2,7 +2,7 @@
 
 ###
 
-GET {{DmTools.Api_HostAddress}}/api/weatherforecast/
+GET {{DmTools.Api_HostAddress}}/api/aliens/
 Accept: application/json
 
 ###

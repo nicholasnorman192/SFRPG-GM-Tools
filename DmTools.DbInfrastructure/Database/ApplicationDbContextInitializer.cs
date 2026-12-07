@@ -21,13 +21,13 @@ public static class InitialiserExtensions
 
 public class ApplicationDbContextInitialiser
 {
-	private readonly ILogger<ApplicationDbContextInitialiser> _logger;
-	private readonly ApplicationDbContext _context;
+	private readonly ILogger<ApplicationDbContextInitialiser> logger;
+	private readonly ApplicationDbContext context;
 
 	public ApplicationDbContextInitialiser(ILogger<ApplicationDbContextInitialiser> logger, ApplicationDbContext context)
 	{
-		_logger = logger;
-		_context = context;
+		this.logger = logger;
+		this.context = context;
 	}
 
 	public async Task InitialiseAsync()
@@ -35,12 +35,12 @@ public class ApplicationDbContextInitialiser
 		try
 		{
 			// See https://jasontaylor.dev/ef-core-database-initialisation-strategies
-			await _context.Database.EnsureDeletedAsync();
-			await _context.Database.EnsureCreatedAsync();
+			await context.Database.EnsureDeletedAsync();
+			await context.Database.EnsureCreatedAsync();
 		}
 		catch (Exception ex)
 		{
-			_logger.LogError(ex, "An error occurred while initialising the database.");
+			logger.LogError(ex, "An error occurred while initialising the database.");
 			throw;
 		}
 	}
@@ -53,7 +53,7 @@ public class ApplicationDbContextInitialiser
 		}
 		catch (Exception ex)
 		{
-			_logger.LogError(ex, "An error occurred while seeding the database.");
+			logger.LogError(ex, "An error occurred while seeding the database.");
 			throw;
 		}
 	}
@@ -89,7 +89,7 @@ public class ApplicationDbContextInitialiser
 						 && t.IsAssignableTo(typeof(ISeeder)));
 
 		foreach (var type in seeders) {
-			var task = (Task)type.GetMethod(nameof(ISeeder.TrySeedAsync))!.Invoke(type, [_logger, _context, CancellationToken.None ])!;
+			var task = (Task)type.GetMethod(nameof(ISeeder.TrySeedAsync))!.Invoke(type, [logger, context, CancellationToken.None ])!;
 			await task;
 		}
 	}

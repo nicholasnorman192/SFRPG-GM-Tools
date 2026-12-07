@@ -12,7 +12,7 @@ public class GetAliensQueries(IApplicationDbContext applicationDbContext) : IGet
 
 	public IQueryable<Alien> GetAliens(string name, int[]? crs, string? type, string? environment, int offset, int limit)
 	{
-		IQueryable<Alien> query = applicationDbContext.Aliens;
+		IQueryable<Alien> query = applicationDbContext.Aliens.AsNoTracking();
 
 		if (!string.IsNullOrWhiteSpace(name))
 		{
