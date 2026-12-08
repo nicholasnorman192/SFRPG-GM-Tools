@@ -4,7 +4,7 @@ import { HomeComponent } from "@features/home/home";
 import { CharterComponent } from "@features/charter/charter";
 
 export const COMMON_ROUTES: Routes = [
-    { path: '', component: HomeComponent, pathMatch: 'full' },
-    { path: 'aliens', component: AliensComponent },
-    { path: 'charter', component: CharterComponent },
+    { path: '', component: HomeComponent, pathMatch: 'full', title: "Home" },
+    { path: 'aliens', component: AliensComponent, title: 'Aliens' },
+    { path: 'charter', component: CharterComponent, title: 'Charter' },
 ]
