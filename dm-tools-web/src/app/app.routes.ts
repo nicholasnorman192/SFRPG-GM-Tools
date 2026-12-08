@@ -1,8 +1,6 @@
 import { Routes } from '@angular/router';
-import { HomeComponent } from './home/home';
-import { AliensComponent } from './aliens/aliens';
+import { COMMON_ROUTES } from './core/routing/common.routes';
 
 export const routes: Routes = [
-    { path: '', component: HomeComponent, pathMatch: 'full' },
-    { path: 'aliens', component: AliensComponent },
+    ...COMMON_ROUTES,
 ];
