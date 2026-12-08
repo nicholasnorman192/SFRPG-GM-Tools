@@ -3,21 +3,23 @@
     "search.exclude": {
         "**/node_modules": true,
         "**/bower_components": true,
-        "**/.angular/cache": true,
+        "**/.angular/": true,
         "**/builds": true,
         "**/obj": true,
-        "**/bin": true
+        "**/bin": true,
+        "dm-tools-web/dist/": true
     },
     "files.exclude": {
         "**/bin": true,
+        "**/obj": true,
         "**/node_modules": true,
-        "**/.angular/cache": true,
-        "**/obj": true
+        "**/.angular/": true,
+        "dm-tools-web/dist/": true
     },
     "explorer.autoRevealExclude": {
         "**/bin": true,
         "**/obj": true,
-        "**/.angular/cache": true
+        "**/.angular/": true
     },
     "omnisharp.projectFilesExcludePattern": "**/node_modules/**,**/.git/**,**/bower_components/**, **/bin/**, **/obj/**"
 }
