@@ -1,0 +1,8 @@
+@GmTools.Api_HostAddress = https://localhost:5001
+
+###
+
+GET {{GmTools.Api_HostAddress}}/api/aliens/
+Accept: application/json
+
+###

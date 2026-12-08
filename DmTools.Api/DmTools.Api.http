@@ -1,8 +1,0 @@
-@DmTools.Api_HostAddress = https://localhost:5001
-
-###
-
-GET {{DmTools.Api_HostAddress}}/api/aliens/
-Accept: application/json
-
-###

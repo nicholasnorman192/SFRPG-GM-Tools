@@ -11,13 +11,13 @@
 *.userprefs
 
 # Compiled output
-/dm-tools-web/dist
-/dm-tools-web/tmp
-/dm-tools-web/out-tsc
-/dm-tools-web/bazel-out
+/gm-tools-web/dist
+/gm-tools-web/tmp
+/gm-tools-web/out-tsc
+/gm-tools-web/bazel-out
 
 # Node
-/dm-tools-web/node_modules
+/gm-tools-web/node_modules
 npm-debug.log
 yarn-error.log
 
@@ -58,8 +58,8 @@ bld/
 [Ll]ogs/
 
 # Auto-generated OpenAPI specification and TypeScript API clients
-dm-tools-web/public/openapi/v1.json
-dm-tools-web/src/app/web-api-client.ts
+gm-tools-web/public/openapi/v1.json
+gm-tools-web/src/app/web-api-client.ts
 
 # .NET
 project.lock.json

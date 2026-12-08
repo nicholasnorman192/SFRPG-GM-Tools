@@ -1,2 +1,2 @@
-- Note: agents/reviewer-memory-guide.md and review-output-format.md do not exist in dm-tools-angular (checked 2026-12-07); used generic finding format (API-NNN, severity, principle, files, recommendation).
-- Note: DmTools solution (net11.0) is mid-refactor to clean architecture; Core/Repository services register reflectively via I{ClassName} convention (ServiceRegistrationHelper).
+- Note: agents/reviewer-memory-guide.md and review-output-format.md do not exist in gm-tools-angular (checked 2026-12-07); used generic finding format (API-NNN, severity, principle, files, recommendation).
+- Note: GmTools solution (net11.0) is mid-refactor to clean architecture; Core/Repository services register reflectively via I{ClassName} convention (ServiceRegistrationHelper).

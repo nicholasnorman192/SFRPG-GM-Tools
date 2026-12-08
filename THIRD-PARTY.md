@@ -13,7 +13,7 @@ under the **Open Game License Version 1.0a**. The full license text, including
 the Section 15 copyright notice, is in [`OGL.txt`](OGL.txt).
 
 - **Open Game Content in this project:**
-  - `DmTools.DbInfrastructure/Seeding/Data/aliens.json`: the `cr`, `type`,
+  - `GmTools.DbInfrastructure/Seeding/Data/aliens.json`: the `cr`, `type`,
     and other game-mechanic fields for each creature entry.
   - Any database records seeded from that file.
 - **Not Open Game Content:** the project's own source code (MIT, see above),

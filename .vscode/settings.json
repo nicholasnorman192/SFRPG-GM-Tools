@@ -7,14 +7,14 @@
         "**/builds": true,
         "**/obj": true,
         "**/bin": true,
-        "dm-tools-web/dist/": true
+        "gm-tools-web/dist/": true
     },
     "files.exclude": {
         "**/bin": true,
         "**/obj": true,
         "**/node_modules": true,
         "**/.angular/": true,
-        "dm-tools-web/dist/": true
+        "gm-tools-web/dist/": true
     },
     "explorer.autoRevealExclude": {
         "**/bin": true,

@@ -1,1 +1,1 @@
-- [DmTools layering state](project_dmtools_layering.md) — project refs and recurring OO/layering issues from the 2026-12-07 review
+- [GmTools layering state](project_gmtools_layering.md) — project refs and recurring OO/layering issues from the 2026-12-07 review

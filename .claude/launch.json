@@ -4,14 +4,14 @@
     {
       "name": "api",
       "runtimeExecutable": "dotnet",
-      "runtimeArgs": ["run", "--project", "DmTools.Api", "--launch-profile", "https"],
+      "runtimeArgs": ["run", "--project", "GmTools.Api", "--launch-profile", "https"],
       "port": 5001,
       "url": "https://localhost:5001"
     },
     {
       "name": "web",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "dm-tools-web", "start"],
+      "runtimeArgs": ["--prefix", "gm-tools-web", "start"],
       "port": 4200,
       "url": "https://127.0.0.1:4200"
     }

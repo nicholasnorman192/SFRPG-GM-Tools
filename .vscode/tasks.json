@@ -5,7 +5,7 @@
     {
       "type": "npm",
       "script": "start",
-      "path": "dm-tools-web",
+      "path": "gm-tools-web",
       "isBackground": true,
       "problemMatcher": {
         "owner": "typescript",
@@ -24,7 +24,7 @@
     {
       "type": "npm",
       "script": "test",
-      "path": "dm-tools-web",
+      "path": "gm-tools-web",
       "isBackground": true,
       "problemMatcher": {
         "owner": "typescript",

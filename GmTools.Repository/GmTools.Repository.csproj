@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GmTools.Data\GmTools.Data.csproj" />
+    <ProjectReference Include="..\GmTools.DbInfrastructure\GmTools.DbInfrastructure.csproj" />
+    <ProjectReference Include="..\GmTools.Shared\GmTools.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
