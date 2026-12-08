@@ -1,5 +1,5 @@
 import { Component, inject, OnInit } from '@angular/core';
-import { AliensService } from '../core/layout/nav-header/Services/AliensService';
+import { AliensService } from '@core/layout/nav-header/Services/AliensService';
 
 @Component({
   imports: [],
