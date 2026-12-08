@@ -16,7 +16,7 @@ public class GetAliensQueries(IApplicationDbContext applicationDbContext) : IGet
 
 		if (!string.IsNullOrWhiteSpace(name))
 		{
-			query = query.Where(x => EF.Functions.Like(x.Name, name));
+			query = query.Where(x => EF.Functions.Like(x.Name, $"%{name}%"));
 		}
 
 		if (crs is not null && crs.Length != 0)
@@ -26,7 +26,12 @@ public class GetAliensQueries(IApplicationDbContext applicationDbContext) : IGet
 
 		if (!string.IsNullOrWhiteSpace(type))
 		{
-			query = query.Where(x => EF.Functions.Like(x.Environment, environment));
+			query = query.Where(x => EF.Functions.Like(x.Type, $"%{type}%"));
+		}
+
+		if (!string.IsNullOrWhiteSpace(environment))
+		{
+			query = query.Where(x => EF.Functions.Like(x.Environment, $"%{environment}%"));
 		}
 
 		return query.Skip(offset).Take(limit);
