@@ -2,8 +2,6 @@ import { inject, Injectable } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { RouterStateSnapshot, TitleStrategy } from '@angular/router';
 
-export const DEFAULT_PAGE_TITLE = 'Overview';
-
 @Injectable({ providedIn: 'root' })
 export class AppTitleStrategy extends TitleStrategy {
     private readonly title = inject(Title);

@@ -1,0 +1,6 @@
+<th class="sortable-table-header">
+    @if (title() !== null && title() !== '') {
+    <label [for]="'sortable-table-header-' + title()">{{ title() }}</label>
+    }
+    <input [attr.id]="'sortable-table-header-' + title()" [attr.columnheader]="title()" [(ngModel)]="value" type="text" class="form-control">
+</th>

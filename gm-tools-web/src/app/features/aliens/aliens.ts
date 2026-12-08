@@ -1,16 +1,15 @@
-import { Component, inject, OnInit } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { AliensService } from '@core/layout/nav-header/Services/AliensService';
+import { SortableTableHeaderComponent } from '@shared/ui/sortable-table-header/sortable-table-header';
 
 @Component({
-  imports: [],
+  imports: [SortableTableHeaderComponent],
   selector: 'app-aliens',
   styleUrl: './aliens.css',
   templateUrl: './aliens.html',
 })
-export class AliensComponent implements OnInit {
-  aliensService = inject(AliensService);
- 
-  ngOnInit(): void {
-    this.aliensService.getAliens();
-  }
+export class AliensComponent {
+  alienService = inject(AliensService);
+  aliens = this.alienService.aliens;
+  loading = this.alienService.loading;
 }

@@ -1,15 +1,22 @@
 <div class="container-fluid">
-    <table>
+    <table class="table">
         <thead>
             <tr>
-                <th>Name</th>
-                <th>CR</th>
-                <th>Type</th>
-                <th>Environment</th>
+                <th app-sortable-table-header [title]="'Name'" [value]="alienService.filters().name"
+                    (valueChange)="alienService.setFilters({ name: $event })"></th>
+                <th app-sortable-table-header [title]="'CR'" [value]="alienService.filters().cr"
+                    (valueChange)="alienService.setFilters({ cr: $event })"></th>
+                <th app-sortable-table-header [title]="'Type'" [value]="alienService.filters().type"
+                    (valueChange)="alienService.setFilters({ type: $event })"></th>
+                <th app-sortable-table-header [title]="'environment'" [value]="alienService.filters().environment"
+                    (valueChange)="alienService.setFilters({ environment: $event })"></th>
             </tr>
         </thead>
         <tbody>
-            @for (alien of aliensService.aliens(); track alien.name) {
+            @if (loading()) {
+                <tr><td colspan="4">Loading...</td></tr>
+            }
+            @for (alien of aliens(); track alien.name) {
             <tr>
                 <td>
                     @if (alien.link) {
