@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
   <Project Path="GmTools.Api/GmTools.Api.csproj" Id="1e0fc21e-9665-4a29-ae8c-6e779a368b4f" />
   <Project Path="GmTools.Application/GmTools.Application.csproj" Id="0fe37c88-465d-4e81-868c-6e0ba67d544d" />
   <Project Path="GmTools.Core/GmTools.Core.csproj" Id="9cbb794b-d609-4f24-98fb-902c54cbd404" />
