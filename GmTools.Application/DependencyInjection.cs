@@ -1,4 +1,5 @@
 ﻿using FluentValidation;
+using GmTools.Application.Common.Behaviors;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using System.Reflection;
@@ -13,5 +14,15 @@ public static class DependencyInjection
 			cfg.AddMaps(Assembly.GetExecutingAssembly()));
 
 		builder.Services.AddValidatorsFromAssembly(Assembly.GetExecutingAssembly());
+
+		builder.Services.AddMediatR(cfg =>
+		{
+			cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly());
+			cfg.AddOpenRequestPreProcessor(typeof(LoggingBehaviour<>));
+			cfg.AddOpenBehavior(typeof(UnhandledExceptionBehaviour<,>));
+			cfg.AddOpenBehavior(typeof(AuthorizationBehaviour<,>));
+			cfg.AddOpenBehavior(typeof(ValidationBehaviour<,>));
+			cfg.AddOpenBehavior(typeof(PerformanceBehaviour<,>));
+		});
 	}
 }

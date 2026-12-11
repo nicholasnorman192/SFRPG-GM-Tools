@@ -9,7 +9,7 @@ namespace GmTools.DbInfrastructure.Seeding.Seeders;
 
 public class AlienSeeder : ISeeder
 {
-	static async public Task TrySeedAsync(ILogger<ApplicationDbContextInitialiser> logger, ApplicationDbContext context, CancellationToken cancellationToken = default)
+	static async public Task TrySeedAsync(ILogger<ApplicationDbContextInitializer> logger, ApplicationDbContext context, CancellationToken cancellationToken = default)
 	{
 		if (await context.Aliens.AnyAsync(cancellationToken))
 		{

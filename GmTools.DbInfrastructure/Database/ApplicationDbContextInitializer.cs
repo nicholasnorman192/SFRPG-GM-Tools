@@ -1,36 +1,43 @@
-﻿using GmTools.DbInfrastructure.Common.Interfaces;
+﻿using GmTools.Data.Entities;
+using GmTools.DbInfrastructure.Common.Interfaces;
 using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using System.Reflection;
+using GmTools.Shared;
 
 namespace GmTools.DbInfrastructure.Database;
 
-public static class InitialiserExtensions
+public static class InitializerExtensions
 {
-	public static async Task InitialiseDatabaseAsync(this WebApplication app)
+	public static async Task InitializeDatabaseAsync(this WebApplication app)
 	{
 		using var scope = app.Services.CreateScope();
 
-		var initialiser = scope.ServiceProvider.GetRequiredService<ApplicationDbContextInitialiser>();
+		var initialiser = scope.ServiceProvider.GetRequiredService<ApplicationDbContextInitializer>();
 
-		await initialiser.InitialiseAsync();
+		await initialiser.InitializeAsync();
 		await initialiser.SeedAsync();
 	}
 }
 
-public class ApplicationDbContextInitialiser
+public class ApplicationDbContextInitializer
 {
-	private readonly ILogger<ApplicationDbContextInitialiser> logger;
+	private readonly ILogger<ApplicationDbContextInitializer> logger;
 	private readonly ApplicationDbContext context;
+	private readonly UserManager<AppUser> userManager;
+	private readonly RoleManager<IdentityRole> roleManager;
 
-	public ApplicationDbContextInitialiser(ILogger<ApplicationDbContextInitialiser> logger, ApplicationDbContext context)
+	public ApplicationDbContextInitializer(ILogger<ApplicationDbContextInitializer> logger, ApplicationDbContext context, UserManager<AppUser> userManager, RoleManager<IdentityRole> roleManager)
 	{
 		this.logger = logger;
 		this.context = context;
+		this.userManager = userManager;
+		this.roleManager = roleManager;
 	}
 
-	public async Task InitialiseAsync()
+	public async Task InitializeAsync()
 	{
 		try
 		{
@@ -60,26 +67,24 @@ public class ApplicationDbContextInitialiser
 
 	public async Task TrySeedAsync()
 	{
-		//TODO Normie 12/2/2026 - Uncomment if adding users
-		//// Default roles
-		//var administratorRole = new IdentityRole(Roles.Administrator);
+		var administratorRole = new IdentityRole(Constants.Roles.Administrator);
 
-		//if (_roleManager.Roles.All(r => r.Name != administratorRole.Name))
-		//{
-		//	await _roleManager.CreateAsync(administratorRole);
-		//}
+		if (roleManager.Roles.All(r => r.Name != administratorRole.Name))
+		{
+			await roleManager.CreateAsync(administratorRole);
+		}
 
-		//// Default users
-		//var administrator = new ApplicationUser { UserName = "administrator@localhost", Email = "administrator@localhost" };
+		// Default users
+		var administrator = new AppUser { UserName = "administrator@localhost", Email = "administrator@localhost" };
 
-		//if (_userManager.Users.All(u => u.UserName != administrator.UserName))
-		//{
-		//	await _userManager.CreateAsync(administrator, "Administrator1!");
-		//	if (!string.IsNullOrWhiteSpace(administratorRole.Name))
-		//	{
-		//		await _userManager.AddToRolesAsync(administrator, new[] { administratorRole.Name });
-		//	}
-		//}
+		if (userManager.Users.All(u => u.UserName != administrator.UserName))
+		{
+			await userManager.CreateAsync(administrator, "Administrator1!");
+			if (!string.IsNullOrWhiteSpace(administratorRole.Name))
+			{
+				await userManager.AddToRolesAsync(administrator, new[] { administratorRole.Name });
+			}
+		}
 
 		// Default data
 		// Seed, if necessary

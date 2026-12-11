@@ -3,6 +3,7 @@ using GmTools.Application;
 using GmTools.Core;
 using GmTools.DbInfrastructure;
 using GmTools.DbInfrastructure.Database;
+using GmTools.Repository;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -12,6 +13,7 @@ builder.AddServiceDefaults();
 
 builder.AddApplicationServices();
 builder.AddDbInfrastructureServices();
+builder.AddRepositoryServices();
 builder.AddCoreServices();
 builder.AddWebServices();
 
@@ -28,7 +30,7 @@ var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
 {
-	await app.InitialiseDatabaseAsync();
+	await app.InitializeDatabaseAsync();
 	app.MapHealthChecks("/health");
 
 	// Only health checks tagged with the "live" tag must pass for app to be considered alive
@@ -47,8 +49,6 @@ app.UseCors("Angular");
 app.UseFileServer();
 
 app.MapOpenApi();
-
-//app.MapEndpoints(typeof(Program).Assembly);
 app.MapControllers();
 
 app.MapFallbackToFile("index.html");

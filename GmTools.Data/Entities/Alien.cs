@@ -1,5 +1,4 @@
 ﻿using GmTools.Data.Common;
-using System.ComponentModel.DataAnnotations.Schema;
 
 namespace GmTools.Data.Entities;
 
@@ -15,5 +14,5 @@ public class Alien : BaseEntity
 	public int? CrDenominator { get; set; }
 
 	// Database-computed, read-only. For ORDER BY and range queries.
-	public double? CrValue { get; private set; }
+	public double? CrValue { get; set; }
 }
