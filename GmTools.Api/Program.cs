@@ -8,10 +8,11 @@ using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
 builder.AddServiceDefaults();
 
-builder.AddApplicationServices();
+builder.AddApplicationServices(
+	typeof(GmTools.Core.DependencyInjection).Assembly,
+	typeof(GmTools.Repository.DependencyInjection).Assembly);
 builder.AddDbInfrastructureServices();
 builder.AddRepositoryServices();
 builder.AddCoreServices();
@@ -26,6 +27,7 @@ builder.Services.AddCors(options =>
 			  .AllowAnyMethod();
 	});
 });
+
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())

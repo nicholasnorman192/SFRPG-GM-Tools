@@ -1,6 +1,7 @@
 ﻿using GmTools.Core.Aliens.Models;
 using GmTools.Core.Aliens.Services;
 using MediatR;
+using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GmTools.Api.Controllers;
@@ -13,12 +14,11 @@ public class AliensController(IMediator mediator) : ControllerBase
 
 	[HttpGet(Name = "GetAliens")]
 	[EndpointSummary("Get Aliens")]
-	[EndpointDescription("Retrieves a list of aliens from the SFSRD.")]
-	[ProducesResponseType<List<AlienDto>>(StatusCodes.Status200OK)]
-	public async Task<IActionResult> Get(string? name, string? cr, string? type, string? environment, int offset, int limit, CancellationToken ct)
+	[EndpointDescription("Retrieves a list of aliens based on filtered criteria.")]
+	public async Task<Results<Ok<List<AlienDto>>, BadRequest>> Get(string? name, string? cr, string? type, string? environment, int offset, int limit, CancellationToken ct)
 	{
 		var result = await mediator.Send(new GetAliensService(name, cr, type, environment, offset, limit), ct);
 
-		return result is null ? BadRequest() : Ok(result);
+		return result is null ? TypedResults.BadRequest() : TypedResults.Ok(result);
 	}
 }
