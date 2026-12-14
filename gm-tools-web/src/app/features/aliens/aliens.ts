@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { AliensService } from '@core/layout/nav-header/Services/AliensService';
+import { AliensService } from '@features/aliens/aliens-service';
 import { SortableTableHeaderComponent } from '@shared/ui/sortable-table-header/sortable-table-header';
 
 @Component({
@@ -10,6 +10,7 @@ import { SortableTableHeaderComponent } from '@shared/ui/sortable-table-header/s
 })
 export class AliensComponent {
   alienService = inject(AliensService);
+
   aliens = this.alienService.aliens;
   loading = this.alienService.loading;
 }

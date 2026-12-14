@@ -4,18 +4,18 @@ import { RouterStateSnapshot, TitleStrategy } from '@angular/router';
 
 @Injectable({ providedIn: 'root' })
 export class AppTitleStrategy extends TitleStrategy {
-    private readonly title = inject(Title);
-    private readonly meta = inject(Meta);
+  private readonly title = inject(Title);
+  private readonly meta = inject(Meta);
 
-    constructor() {
-        super();
+  constructor() {
+    super();
+  }
+
+  override updateTitle(routerState: RouterStateSnapshot) {
+    const title = this.buildTitle(routerState);
+
+    if (title !== undefined) {
+      this.title.setTitle(title ? `${title} | Starfinder GM Tools` : 'Starfinder GM Tools');
     }
-
-    override updateTitle(routerState: RouterStateSnapshot) {
-        const title = this.buildTitle(routerState);
-
-        if (title !== undefined) {
-            this.title.setTitle(title ? `${title} | Starfinder GM Tools` : 'Starfinder GM Tools');
-        }
-    }
+  }
 }

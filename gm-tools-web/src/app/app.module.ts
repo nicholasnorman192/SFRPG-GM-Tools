@@ -3,9 +3,6 @@ import { FormsModule } from '@angular/forms';
 import { NavHeaderComponent } from '@core/layout/nav-header/nav-header';
 
 @NgModule({
-    imports: [
-        NavHeaderComponent,
-        FormsModule,
-    ],
+  imports: [NavHeaderComponent, FormsModule],
 })
-export class AppModule { }
+export class AppModule {}
