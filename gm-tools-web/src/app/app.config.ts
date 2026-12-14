@@ -1,10 +1,18 @@
-import { provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/common/http';
-import { APP_ID, ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/common/http';
+import {
+  APP_ID,
+  ApplicationConfig,
+  inject,
+  provideAppInitializer,
+  provideBrowserGlobalErrorListeners,
+} from '@angular/core';
 import { provideRouter, TitleStrategy } from '@angular/router';
+import { AuthorizeInterceptor } from '@core/authorization/authorization-interceptor';
+import { AuthService } from '@core/authorization/authorization-service';
+import { AppTitleStrategy } from '@core/routing/app-title.strategy';
 
 import { routes } from './app.routes';
 import { API_BASE_URL } from './web-api-client';
-import { AppTitleStrategy } from '@core/routing/app-title.strategy';
 
 export function getApiBaseUrl(): string {
   const url = document.getElementsByTagName('base')[0].href;
@@ -13,11 +21,13 @@ export function getApiBaseUrl(): string {
 
 export const appConfig: ApplicationConfig = {
   providers: [
-    provideBrowserGlobalErrorListeners(),
-    provideRouter(routes),
-    provideHttpClient(withXhr(), withInterceptorsFromDi()),
     { provide: APP_ID, useValue: 'ng-cli-universal' },
     { provide: API_BASE_URL, useFactory: getApiBaseUrl, deps: [] },
-    { provide: TitleStrategy, useClass: AppTitleStrategy }
+    { provide: HTTP_INTERCEPTORS, useClass: AuthorizeInterceptor, multi: true },
+    { provide: TitleStrategy, useClass: AppTitleStrategy },
+    provideRouter(routes),
+    provideBrowserGlobalErrorListeners(),
+    provideAppInitializer(() => inject(AuthService).initialize()),
+    provideHttpClient(withXhr(), withInterceptorsFromDi()),
   ],
 };
