@@ -11,9 +11,9 @@ namespace GmTools.Api.Infrastructure.OperationTransformers;
 /// <see cref="EndpointDescriptionAttribute"/> directly, so metadata is applied here by
 /// matching on the operation's relative path (and HTTP method for ambiguous paths).
 /// </summary>
-internal sealed class IdentityApiOperationTransformer : IOpenApiOperationTransformer
+public sealed class IdentityApiOperationTransformer : IOpenApiOperationTransformer
 {
-	private static readonly Dictionary<string, (string Summary, string Description)> _metadata = new()
+	private static readonly Dictionary<string, (string Summary, string Description)> metadata = new()
 	{
 		["api/Users/register"] = ("Register", "Creates a new user account."),
 		["api/Users/login"] = ("Log in", "Authenticates a user. Use ?useCookies=true for cookie-based authentication."),
@@ -32,7 +32,7 @@ internal sealed class IdentityApiOperationTransformer : IOpenApiOperationTransfo
 		var path = context.Description.RelativePath ?? "";
 		var key = $"{path} {context.Description.HttpMethod?.ToUpperInvariant()}";
 
-		if (_metadata.TryGetValue(key, out var meta) || _metadata.TryGetValue(path, out meta))
+		if (metadata.TryGetValue(key, out var meta) || metadata.TryGetValue(path, out meta))
 		{
 			operation.Summary = meta.Summary;
 			operation.Description = meta.Description;

@@ -1,4 +1,5 @@
 ﻿using GmTools.Data.Entities;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
@@ -11,18 +12,14 @@ public class UsersController(SignInManager<AppUser> signInManager) : ControllerB
 {
 	private readonly SignInManager<AppUser> signInManager = signInManager;
 
+	[Authorize]
+	[HttpPost(Name = "Logout")]
+	[Tags("Users")]
 	[EndpointSummary("Log out")]
 	[EndpointDescription("Logs out the current user by clearing the authentication cookie.")]
-	[ProducesResponseType(StatusCodes.Status200OK)]
-	[ProducesResponseType(StatusCodes.Status401Unauthorized)]
-	public async Task<Results<Ok, UnauthorizedHttpResult>> Logout([FromBody] object empty)
+	public async Task<Results<Ok, UnauthorizedHttpResult>> Logout()
 	{
-		if (empty is not null)
-		{
-			await signInManager.SignOutAsync();
-			return TypedResults.Ok();
-		}
-
-		return TypedResults.Unauthorized();
+		await signInManager.SignOutAsync();
+		return TypedResults.Ok();
 	}
 }

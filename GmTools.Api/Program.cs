@@ -1,4 +1,5 @@
 using GmTools.Api;
+using GmTools.Api.Infrastructure;
 using GmTools.Application;
 using GmTools.Core;
 using GmTools.DbInfrastructure;
@@ -51,6 +52,7 @@ app.UseCors("Angular");
 app.UseFileServer();
 
 app.MapOpenApi();
+app.RegisterUserRoutes();
 app.MapControllers();
 
 app.MapFallbackToFile("index.html");
