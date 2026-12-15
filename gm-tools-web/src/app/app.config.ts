@@ -11,7 +11,7 @@ import { AuthorizeInterceptor } from '@core/authorization/authorization-intercep
 import { AuthService } from '@core/authorization/authorization-service';
 import { AppTitleStrategy } from '@core/routing/app-title.strategy';
 
-import { routes } from './app-routing.module';
+import { routes } from './app.routes';
 import { API_BASE_URL } from './web-api-client';
 
 export function getApiBaseUrl(): string {
