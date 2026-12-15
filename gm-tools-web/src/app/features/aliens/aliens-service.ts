@@ -29,7 +29,7 @@ export class AliensService {
   private readonly resource = rxResource({
     params: () => ({ ...this._filters(), ...this._paging() }),
     stream: ({ params }) =>
-      timer(300).pipe(
+      timer(250).pipe(
         switchMap(() =>
           this.aliensClient.getAliens(
             params.name,
