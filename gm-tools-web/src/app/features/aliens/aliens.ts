@@ -13,4 +13,5 @@ export class AliensComponent {
 
   aliens = this.alienService.aliens;
   loading = this.alienService.loading;
+  error = this.alienService.error;
 }
