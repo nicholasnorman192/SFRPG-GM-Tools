@@ -1,0 +1,39 @@
+{
+  "initialFocuses": [
+    {
+      "name": "Aesthetics",
+      "description": "A comfortable place to live and work that is also pleasing to the eye.",
+      "adjustments": {
+        "Culture": 1
+      }
+    },
+    {
+      "name": "Community",
+      "description": "Settlers get along with one another.",
+      "adjustments": {
+        "Accord": 1
+      }
+    },
+    {
+      "name": "Production",
+      "description": "Every citizen has a job and contributes to the charter's future.",
+      "adjustments": {
+        "Economy": 1
+      }
+    },
+    {
+      "name": "Research",
+      "description": "Learn as much as possible about the new world and its native species.",
+      "adjustments": {
+        "Technology": 1
+      }
+    },
+    {
+      "name": "Thaumaturgy",
+      "description": "Discover the planet's occult secrets before they cause harm.",
+      "adjustments": {
+        "Magic": 1
+      }
+    }
+  ]
+}
