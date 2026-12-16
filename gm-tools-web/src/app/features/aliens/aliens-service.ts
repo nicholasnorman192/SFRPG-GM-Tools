@@ -43,8 +43,9 @@ export class AliensService {
       ),
   });
 
-  readonly aliens = computed(() => this.resource.value() ?? []);
+  readonly aliens = computed(() => (this.resource.hasValue() ? this.resource.value() : []));
   readonly loading = this.resource.isLoading;
+  readonly error = this.resource.error;
 
   setFilters(patch: Partial<AlienFilters>): void {
     this._filters.update((x) => ({ ...x, ...patch }));
