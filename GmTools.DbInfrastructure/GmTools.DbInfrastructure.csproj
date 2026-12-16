@@ -11,6 +11,7 @@
     <None Remove="Seeding\Data\aliens.json" />
     <None Remove="Seeding\Data\basic-projects.json" />
     <None Remove="Seeding\Data\initial-focuses.json" />
+    <None Remove="Seeding\Data\patron-types.json" />
     <None Remove="Seeding\Data\project-relationships.json" />
   </ItemGroup>
 
@@ -25,6 +26,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
     <EmbeddedResource Include="Seeding\Data\initial-focuses.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seeding\Data\patron-types.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
     <EmbeddedResource Include="Seeding\Data\project-relationships.json">

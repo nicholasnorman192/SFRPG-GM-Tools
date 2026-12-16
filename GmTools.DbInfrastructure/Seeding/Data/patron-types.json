@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Conservation",
+    "description": "Patron wants a settlement that uses magic to preserve harmony with nature, hampering technology.",
+    "adjustments": {
+      "Magic": 1,
+      "Technology": -1
+    }
+  },
+  {
+    "name": "Expansion",
+    "description": "Patron belongs to a large empire seeking a foothold on the planet; settlers have little time for arcane theory.",
+    "adjustments": {
+      "Accord": 1,
+      "Magic": -1
+    }
+  },
+  {
+    "name": "Experimental",
+    "description": "Patron funds a scientific project of great import, at the cost of considerable debt.",
+    "adjustments": {
+      "Technology": 1,
+      "Economy": -1
+    }
+  },
+  {
+    "name": "Exploration",
+    "description": "Patron wants the wilderness surveyed for relics; settlers seek cultural knowledge but clash over methods.",
+    "adjustments": {
+      "Culture": 1,
+      "Accord": -1
+    }
+  },
+  {
+    "name": "Grant",
+    "description": "Patron grants funds and has no expectations, but controls the list of settlers, many of whom want to get rich.",
+    "adjustments": {
+      "Economy": 1,
+      "Culture": -1
+    }
+  },
+  {
+    "name": "Open",
+    "description": "No patron: free agents staking their own claim with no restrictions and no direct support."
+  }
+]
