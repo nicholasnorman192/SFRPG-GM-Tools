@@ -1,0 +1,1720 @@
+[
+  {
+    "name": "Artificial Intelligence",
+    "description": "Develop a true artificial intelligence program.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 28,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 10
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 10
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Armory",
+    "description": "A place to manufacture, store, and sell weapons and armor.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 10,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Technology",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Augmentation Clinic",
+    "description": "A facility where augmentations can be purchased and installed.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 10,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Economy",
+        "minimumScore": 4
+      },
+      {
+        "trait": "Magic",
+        "minimumScore": 4
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Magic",
+        "amount": 1
+      },
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Bank",
+    "description": "A financial institution.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 8,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Economy",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Broadcast Studio",
+    "description": "A studio for creating news and entertainment media.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 15,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 5
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 3
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      },
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Courthouse",
+    "description": "A place for legal proceedings.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 14,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 5
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": [
+      {
+        "requiredProject": "Law Enforcement Agency",
+        "scope": "Charter",
+        "alternativeGroup": null
+      }
+    ]
+  },
+  {
+    "name": "Defenses",
+    "description": "Sturdy walls or automated security measures around a single settlement.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 10,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Technology",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Elite Reclamation Team",
+    "description": "Advanced survey drones and divinations let the charter expand faster.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 22,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "When undertaking Claim Hex, 2 hexes can be claimed instead of 1. Each hex must meet the requirements, costs 1 RU, and adds 1 to size.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 5
+      },
+      {
+        "trait": "Magic",
+        "minimumScore": 7
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 7
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Embassy",
+    "description": "Houses diplomats from a political entity with which the charter has a trade deal.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 10,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": true,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "Requires a Trade Deal. Must be placed in a settlement. Only one embassy per political entity.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 5
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": [
+      {
+        "requiredProject": "Trade Deal",
+        "scope": "Charter",
+        "alternativeGroup": null
+      }
+    ]
+  },
+  {
+    "name": "Energy Grid",
+    "description": "Efficiently transfers power from one place to another.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 15,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 6
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Entertainment Quarter",
+    "description": "An area set aside for theaters, concert halls, and similar entertainments.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 6,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      },
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Factory",
+    "description": "Manufacturing increases in the chosen settlement.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 15,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 1,
+    "settlementDieStepIncrease": 1,
+    "specialBenefit": "Increase the Settlement Die of the settlement by 1 step (d6->d8->d10->d12->d20).",
+    "specialRules": "Each factory built adds +1 to the Economy and Technology requirements of future factory projects.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Economy",
+        "minimumScore": 4
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Fusion Enchanter",
+    "description": "Attracts someone who creates and installs weapon fusions.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 10,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Economy",
+        "minimumScore": 3
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Magic",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Government Seat",
+    "description": "A building housing the charter's government.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 5,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "Only one government seat, placed in a settlement.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Graveyard",
+    "description": "An area set aside to care for and bury the dead.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 8,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 2
+      },
+      {
+        "trait": "Magic",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Hospital",
+    "description": "A medical center or other place of healing.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 8,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Magic",
+        "minimumScore": 2
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Infosphere",
+    "description": "An infosphere covering the entire charter.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 18,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "At the GM's discretion it can connect with other infospheres on the planet.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 5
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 6
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Law Enforcement Agency",
+    "description": "An agency to police settled areas, bring criminals to justice, and rehabilitate them.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 10,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 3
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 3
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Ley Line Network",
+    "description": "Harnesses magical power from the planet's natural ley line system.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 18,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 7
+      },
+      {
+        "trait": "Magic",
+        "minimumScore": 7
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Magic",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Library",
+    "description": "A repository of knowledge.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 8,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Magic",
+        "amount": 1
+      },
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Menagerie",
+    "description": "A zoo or aquarium for interesting animals.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 12,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 5
+      },
+      {
+        "trait": "Culture",
+        "minimumScore": 3
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Monument",
+    "description": "A noteworthy statue or other monument.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 12,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Nature Preserve",
+    "description": "Sets aside a single hex as a nature preserve.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 14,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": true,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "The hex can't contain any other project or settlement, not even a road, while controlled.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Magic",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Observatory",
+    "description": "A facility to study space phenomena.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 12,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": true,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 3
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Magic",
+        "amount": 1
+      },
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [
+      {
+        "terrain": "Hill"
+      },
+      {
+        "terrain": "Mountain"
+      }
+    ],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Oracle",
+    "description": "Mystics and clairvoyants divine the future for the charter.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 30,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": "Spend 5 RU during Upkeep to roll the Event Phase immediately; event effects still occur in the Event Phase.",
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Magic",
+        "minimumScore": 12
+      }
+    ],
+    "traitBenefits": [],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Orbital Habitat",
+    "description": "A high-atmosphere platform staffed with scientists.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 30,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "Requires a Space Elevator or a Spaceport. The table gives no placement, so it is treated as a charter project.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Technology",
+        "minimumScore": 12
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": [
+      {
+        "requiredProject": "Space Elevator",
+        "scope": "Charter",
+        "alternativeGroup": 1
+      },
+      {
+        "requiredProject": "Spaceport",
+        "scope": "Charter",
+        "alternativeGroup": 1
+      }
+    ]
+  },
+  {
+    "name": "Recharging Station",
+    "description": "A public station where characters recharge batteries and environmental protections for free.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 5,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Technology",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Religious Institution",
+    "description": "A church or shrine to deities of the charter's choice.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 5,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Magic",
+        "minimumScore": 1
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      },
+      {
+        "trait": "Magic",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Research Institute",
+    "description": "Pursues an important scientific endeavor.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 10,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 5
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 5
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Residential Improvements",
+    "description": "Replaces prefabricated buildings with sturdier housing.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 6,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Economy",
+        "minimumScore": 1
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Restaurant Quarter",
+    "description": "Part of a settlement set aside for restaurants and other dining facilities.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 6,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Economy",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      },
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Road",
+    "description": "Travel routes that make movement within the charter easier.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 6,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": "Reduces travel times; with hexploration, reduces hexploration activities needed to cross the hex by 1 (minimum 1).",
+    "specialRules": "Any controlled hex without a settlement or road. A hex project may share a hex with a road if the road is its only other project.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Technology",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Satellite Launch System",
+    "description": "A launch system to put communication and observation satellites in orbit.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 8,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Technology",
+        "minimumScore": 6
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "School",
+    "description": "A learning institution for young students.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 8,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 1
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      },
+      {
+        "trait": "Magic",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Shopping Center",
+    "description": "A marketplace, trading post, or mall.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 6,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 2
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      },
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Solarian Monastery",
+    "description": "A retreat dedicated to the Cycle and solarian training.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 14,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": true,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 6
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Magic",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [
+      {
+        "terrain": "Hill"
+      },
+      {
+        "terrain": "Mountain"
+      }
+    ],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Space Elevator",
+    "description": "A massive space elevator linked to the planet's surface in the chosen hex.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 28,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": true,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Magic",
+        "minimumScore": 8
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 10
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [
+      {
+        "terrain": "Plains"
+      }
+    ],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Spaceport",
+    "description": "Landing pads and other facilities for starships.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 20,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": true,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "The hex must be adjacent to a settlement.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Technology",
+        "minimumScore": 8
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [
+      {
+        "terrain": "Plains"
+      }
+    ],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Sports Arena",
+    "description": "A dedicated sports stadium or multi-purpose arena.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 12,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 6
+      },
+      {
+        "trait": "Economy",
+        "minimumScore": 3
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Starfinder Society Lodge",
+    "description": "The Starfinder Society is invited to build a lodge.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 15,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": true,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "Listed as a charter project, but a single hex must be selected; it can't contain a settlement or other project.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 4
+      },
+      {
+        "trait": "Magic",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      },
+      {
+        "trait": "Magic",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Technomancer Circle",
+    "description": "A cabal of technomancers works on the charter's behalf.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 16,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Magic",
+        "minimumScore": 6
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Magic",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Terraform",
+    "description": "Change the terrain of a single controlled hex to any terrain type.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 26,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": false,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": "Set the chosen hex's terrain to aquatic, desert, forest, hill, marsh, mountain, or plains.",
+    "specialRules": "Applied by updating CharterHex.Terrain; no project instance is stored.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Magic",
+        "minimumScore": 10
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 10
+      }
+    ],
+    "traitBenefits": [],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Trade Deal",
+    "description": "An economic deal with another political entity to trade goods and services.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 20,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": true,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": "Once per charter turn, reroll 1 Settlement Die.",
+    "specialRules": "Can be taken multiple times, but only one trade deal per political entity.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 7
+      },
+      {
+        "trait": "Economy",
+        "minimumScore": 7
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "University",
+    "description": "An institution of higher learning.",
+    "category": "Advanced",
+    "placement": "Settlement",
+    "resourceUnitCost": 18,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "The chosen settlement must have a School.",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Accord",
+        "minimumScore": 5
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Culture",
+        "amount": 1
+      },
+      {
+        "trait": "Magic",
+        "amount": 1
+      },
+      {
+        "trait": "Technology",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": [
+      {
+        "requiredProject": "School",
+        "scope": "Settlement",
+        "alternativeGroup": null
+      }
+    ]
+  },
+  {
+    "name": "Upgraded Resource Node",
+    "description": "Improves a resource node's Resource Die to a d6 while the hex is controlled.",
+    "category": "Advanced",
+    "placement": "ExistingProject",
+    "resourceUnitCost": 6,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": "D6",
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Economy",
+        "minimumScore": 4
+      },
+      {
+        "trait": "Technology",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": "Build Resource Node",
+    "prerequisites": []
+  },
+  {
+    "name": "Waste Disposal",
+    "description": "A safe method for settlements and industry to dispose of waste.",
+    "category": "Advanced",
+    "placement": "Charter",
+    "resourceUnitCost": 6,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": 1,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": false,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": null,
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Culture",
+        "minimumScore": 1
+      },
+      {
+        "trait": "Magic",
+        "minimumScore": 1
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Accord",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  },
+  {
+    "name": "Waterfront",
+    "description": "Docks for transporting goods over water.",
+    "category": "Advanced",
+    "placement": "Hex",
+    "resourceUnitCost": 10,
+    "costPerExistingSettlement": 0,
+    "maxPerCharter": null,
+    "createsProjectInstance": true,
+    "occupiesHexExclusively": true,
+    "requiresPartnerName": false,
+    "providedResourceDie": null,
+    "requirementIncreasePerExistingInstance": 0,
+    "settlementDieStepIncrease": 0,
+    "specialBenefit": null,
+    "specialRules": "The hex must be aquatic terrain or adjacent to aquatic terrain (checked by the application, not by terrain restriction rows).",
+    "source": "Starfinder #40: Planetfall pg. 46-47",
+    "traitRequirements": [
+      {
+        "trait": "Technology",
+        "minimumScore": 4
+      }
+    ],
+    "traitBenefits": [
+      {
+        "trait": "Economy",
+        "amount": 1
+      }
+    ],
+    "allowedTerrains": [],
+    "targetProject": null,
+    "prerequisites": []
+  }
+]

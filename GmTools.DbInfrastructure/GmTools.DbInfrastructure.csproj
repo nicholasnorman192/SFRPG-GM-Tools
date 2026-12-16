@@ -7,10 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Seeding\Data\advanced-projects.json" />
     <None Remove="Seeding\Data\aliens.json" />
   </ItemGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="Seeding\Data\advanced-projects.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
     <EmbeddedResource Include="Seeding\Data\aliens.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
