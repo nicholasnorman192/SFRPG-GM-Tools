@@ -14,4 +14,12 @@ public static class Constants
 		public const string DatabaseServer = "dbserver";
 		public const string Database = "GmToolsDb";
 	}
+
+	public static class Database
+	{
+		public static class Restrictions
+		{
+			public const int PersistedEnumMaxLenght = 200;
+		}
+	}
 }
