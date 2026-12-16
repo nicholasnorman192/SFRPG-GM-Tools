@@ -9,6 +9,7 @@
   <ItemGroup>
     <None Remove="Seeding\Data\advanced-projects.json" />
     <None Remove="Seeding\Data\aliens.json" />
+    <None Remove="Seeding\Data\basic-projects.json" />
   </ItemGroup>
 
   <ItemGroup>
@@ -16,6 +17,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
     <EmbeddedResource Include="Seeding\Data\aliens.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seeding\Data\basic-projects.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
   </ItemGroup>
