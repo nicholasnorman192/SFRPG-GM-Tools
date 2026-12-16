@@ -1,0 +1,37 @@
+{
+  "prerequisites": [
+    {
+      "project": "Courthouse",
+      "requires": "Law Enforcement Agency",
+      "scope": "Charter"
+    },
+    {
+      "project": "University",
+      "requires": "School",
+      "scope": "Settlement"
+    },
+    {
+      "project": "Embassy",
+      "requires": "Trade Deal",
+      "scope": "Charter"
+    },
+    {
+      "project": "Orbital Habitat",
+      "requires": "Space Elevator",
+      "scope": "Charter",
+      "alternativeGroup": 1
+    },
+    {
+      "project": "Orbital Habitat",
+      "requires": "Spaceport",
+      "scope": "Charter",
+      "alternativeGroup": 1
+    }
+  ],
+  "upgrades": [
+    {
+      "project": "Upgraded Resource Node",
+      "target": "Build Resource Node"
+    }
+  ]
+}
