@@ -5,6 +5,7 @@ import { FormsModule } from '@angular/forms';
   imports: [FormsModule],
   // eslint-disable-next-line @angular-eslint/component-selector
   selector: 'th[app-sortable-table-header]',
+  host: { class: 'sortable-table-header' },
   styleUrl: './sortable-table-header.css',
   templateUrl: './sortable-table-header.html',
 })
