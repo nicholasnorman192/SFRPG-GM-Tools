@@ -1,10 +1,12 @@
 import { AsyncPipe } from '@angular/common';
 import { Component, inject } from '@angular/core';
-import { Router, RouterLink, RouterLinkActive } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
+
 import { AuthService } from '@core/authorization/authorization-service';
+import { NavLinkComponent } from '../nav-link/nav-link';
 
 @Component({
-  imports: [RouterLink, RouterLinkActive, AsyncPipe],
+  imports: [NavLinkComponent, RouterLink, AsyncPipe],
   selector: 'app-nav-header',
   styleUrl: './nav-header.css',
   templateUrl: './nav-header.html',

@@ -26,14 +26,14 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "tabler-theme.min.js",
+                "input": "node_modules/@tabler/core/dist/js"
               }
             ],
             "styles": [
-              "src/styles.scss",
-              "node_modules/@tabler/core/dist/css/tabler.min.css"
-            ],
-            "scripts": [
-              "node_modules/@tabler/core/dist/js/tabler.min.js"
+              "src/styles.scss"
             ]
           },
           "configurations": {

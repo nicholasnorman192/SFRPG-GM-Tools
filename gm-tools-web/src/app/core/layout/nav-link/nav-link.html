@@ -1,0 +1,6 @@
+<a class="nav-link" [routerLink]="routeLink()" [attr.aria-current]="isActive() ? 'page' : null">
+  <span class="nav-link-icon">
+    <i class="fa-solid" [class]="faIcon()"></i>
+  </span>
+  <span class="nav-link-title">{{ title() }}</span>
+</a>
