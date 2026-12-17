@@ -15,6 +15,8 @@ public class UserCharterDto
 	public int MaxItemLevel { get; set; }
 	public int Size { get; set; }
 
+	public int ResourceUnits { get; set; }
+
 	public Dictionary<CharterTrait, int> TraitScores { get; set; } = [];
 
 	private class Mapping : Profile
