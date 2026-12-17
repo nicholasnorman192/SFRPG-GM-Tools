@@ -14,6 +14,8 @@ public class Charter : BaseAuditableEntity
 	public int MaxItemLevel { get; set; } = 4;
 	public int Unrest { get; set; }
 
+	public int ResourceUnits { get; set; }
+
 	public PatronTypeDefinition PatronType { get; private set; } = null!;
 	public InitialFocusDefinition InitialFocus { get; private set; } = null!;
 	public AppUser Owner { get; private set; } = null!;
