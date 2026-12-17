@@ -8,14 +8,14 @@ using Microsoft.EntityFrameworkCore;
 
 namespace GmTools.Core.Aliens.Services;
 
-public record GetAliensService(string? Name, string? Cr, string? Type, string? Environment, int Offset, int Limit) : IRequest<List<AlienDto>>;
+public record GetAliensRequest(string? Name, string? Cr, string? Type, string? Environment, int Offset, int Limit) : IRequest<List<AlienDto>>;
 
-public class GetAliensServiceHandler(IMapper mapper, IGetAliensQueries getAliensQueries) : IRequestHandler<GetAliensService, List<AlienDto>>
+public class GetAliensHandler(IMapper mapper, IGetAliensQueries getAliensQueries) : IRequestHandler<GetAliensRequest, List<AlienDto>>
 {
 	private readonly IMapper mapper = mapper;
 	private readonly IGetAliensQueries getAliensQueries = getAliensQueries;
 
-	public Task<List<AlienDto>> Handle(GetAliensService request, CancellationToken cancellationToken)
+	public Task<List<AlienDto>> Handle(GetAliensRequest request, CancellationToken cancellationToken)
 	{
 		Guard.Against.NegativeOrZero(request.Limit, nameof(request.Limit));
 		Guard.Against.Negative(request.Offset, nameof(request.Offset));

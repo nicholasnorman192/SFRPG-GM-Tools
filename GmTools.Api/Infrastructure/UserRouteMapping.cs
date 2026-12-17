@@ -2,9 +2,9 @@
 
 namespace GmTools.Api.Infrastructure;
 
-public static class UserRouteRegistration
+public static class UserRouteMapping
 {
-	public static WebApplication RegisterUserRoutes(this WebApplication app)
+	public static WebApplication MapUserRoutes(this WebApplication app)
 	{
 		var group = app.MapGroup("api/Users").WithTags("Users");
 		group.MapIdentityApi<AppUser>();

@@ -13,6 +13,7 @@ public sealed class CharterConfiguration : IEntityTypeConfiguration<Charter>
 			.HasMaxLength(200);
 
 		builder.Property(x => x.Concept).HasMaxLength(10000);
+		builder.Property(x => x.Notes).HasMaxLength(20000);
 
 		builder.HasOne(x => x.PatronType)
 			.WithMany()

@@ -52,7 +52,7 @@ app.UseCors("Angular");
 app.UseFileServer();
 
 app.MapOpenApi();
-app.RegisterUserRoutes();
+app.MapUserRoutes();
 app.MapControllers();
 
 app.MapFallbackToFile("index.html");

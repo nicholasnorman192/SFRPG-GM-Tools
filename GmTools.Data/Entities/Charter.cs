@@ -9,7 +9,8 @@ public class Charter : BaseAuditableEntity
 	public string OwnerID { get; private set; } = null!;
 
 	public string Name { get; private set; } = string.Empty;
-	public string? Concept { get; set; }
+	public string? Concept { get; set; } = string.Empty;
+	public string? Notes { get; set; } = null;
 	public int MaxItemLevel { get; set; } = 4;
 	public int Unrest { get; set; }
 
@@ -27,13 +28,15 @@ public class Charter : BaseAuditableEntity
 	public Charter(string name, string? concept, AppUser owner, PatronTypeDefinition patronType, InitialFocusDefinition initialFocus)
 	{
 		ArgumentException.ThrowIfNullOrWhiteSpace(name);
+		ArgumentNullException.ThrowIfNull(owner);
 		ArgumentNullException.ThrowIfNull(patronType);
 		ArgumentNullException.ThrowIfNull(initialFocus);
 
 		Name = name.Trim();
 		Concept = concept;
-		PatronType = patronType;
+		Owner = owner;
 		OwnerID = owner.Id;
+		PatronType = patronType;
 		PatronTypeID = patronType.ID;
 		InitialFocus = initialFocus;
 		InitialFocusID = initialFocus.ID;

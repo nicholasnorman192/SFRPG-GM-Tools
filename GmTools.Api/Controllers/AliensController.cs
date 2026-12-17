@@ -17,7 +17,7 @@ public class AliensController(IMediator mediator) : ControllerBase
 	[EndpointDescription("Retrieves a list of aliens based on filtered criteria.")]
 	public async Task<Results<Ok<List<AlienDto>>, BadRequest>> Get(string? name, string? cr, string? type, string? environment, int offset, int limit, CancellationToken ct)
 	{
-		var result = await mediator.Send(new GetAliensService(name, cr, type, environment, offset, limit), ct);
+		var result = await mediator.Send(new GetAliensRequest(name, cr, type, environment, offset, limit), ct);
 
 		return result is null ? TypedResults.BadRequest() : TypedResults.Ok(result);
 	}
