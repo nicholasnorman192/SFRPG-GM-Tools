@@ -26,8 +26,8 @@ public class ProjectDefinition : BaseAuditableEntity
 
 	public ProjectDefinition? TargetProjectDefinition { get; set; }
 
-	public HashSet<TraitRequirement> TraitRequirements { get; } = [];
-	public HashSet<TraitModifier> TraitBenefits { get; } = [];
-	public HashSet<ProjectPrerequisite> Prerequisites { get; } = [];
-	public HashSet<ProjectTerrainRestriction> AllowedTerrains { get; } = [];
+	public List<TraitRequirement> TraitRequirements { get; } = [];
+	public List<TraitModifier> TraitBenefits { get; } = [];
+	public List<ProjectPrerequisite> Prerequisites { get; } = [];
+	public List<ProjectTerrainRestriction> AllowedTerrains { get; } = [];
 }

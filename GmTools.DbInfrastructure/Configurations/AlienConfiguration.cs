@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace GmTools.DbInfrastructure.Configurations;
 
-public class AlienConfiguration : IEntityTypeConfiguration<Alien>
+public sealed class AlienConfiguration : IEntityTypeConfiguration<Alien>
 {
 	public void Configure(EntityTypeBuilder<Alien> builder)
 	{

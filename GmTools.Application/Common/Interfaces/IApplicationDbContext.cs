@@ -6,6 +6,7 @@ namespace GmTools.Application.Common.Interfaces;
 public interface IApplicationDbContext
 {
 	DbSet<Alien> Aliens { get; }
+	DbSet<TerrainType> TerrainTypes { get; }
 	DbSet<PatronTypeDefinition> PatronTypeDefinitions { get; }
 	DbSet<InitialFocusDefinition> InitialFocusDefinitions { get; }
 	DbSet<ProjectDefinition> ProjectDefinitions { get; }

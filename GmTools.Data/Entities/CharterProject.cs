@@ -1,8 +1,9 @@
-﻿using GmTools.Data.Enums;
+﻿using GmTools.Data.Common;
+using GmTools.Data.Enums;
 
 namespace GmTools.Data.Entities;
 
-public class CharterProject
+public class CharterProject : BaseAuditableEntity
 {
 	public long CharterID { get; set; }
 	public long ProjectDefinitionID { get; set; }
@@ -17,7 +18,7 @@ public class CharterProject
 
 	public Charter Charter { get; set; } = null!;
 	public ProjectDefinition ProjectDefinition { get; set; } = null!;
-	
+
 	public CharterHex? Hex { get; set; }
 	public CharterProject? TargetCharterProject { get; set; }
 	public Settlement? Settlement { get; set; }

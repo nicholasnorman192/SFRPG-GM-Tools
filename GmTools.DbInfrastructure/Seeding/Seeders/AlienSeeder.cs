@@ -4,47 +4,49 @@ using GmTools.DbInfrastructure.Database;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 
 namespace GmTools.DbInfrastructure.Seeding.Seeders;
 
 public class AlienSeeder : ISeeder
 {
-	static async public Task TrySeedAsync(ILogger<ApplicationDbContextInitializer> logger, ApplicationDbContext context, CancellationToken cancellationToken = default)
+	private static readonly JsonSerializerOptions jsonOptions = new()
 	{
-		if (await context.Aliens.AnyAsync(cancellationToken))
+		PropertyNameCaseInsensitive = true,
+	};
+
+	public static async Task<bool> AlreadySeeded(ILogger<ApplicationDbContextInitializer> logger, ApplicationDbContext context, CancellationToken cancellationToken = default)
+	{
+		if (!await context.Aliens.AnyAsync(cancellationToken))
 		{
-			logger.LogInformation("Aliens already seeded.");
-			return;
+			return false;
 		}
 
-		var asm = typeof(AlienSeeder).Assembly;
-		var resource = asm.GetManifestResourceNames().Single(n => n.EndsWith("aliens.json"));
+		logger.LogInformation("Aliens already seeded.");
+		return true;
+	}
 
-		await using (var stream = asm.GetManifestResourceStream(resource)!)
-		{
-			var rows = (await JsonSerializer.DeserializeAsync<List<AlienSeedDto>>(
-				stream,
-				new JsonSerializerOptions { PropertyNameCaseInsensitive = true },
-				cancellationToken))!;
+	public static async Task TrySeedAsync(ILogger<ApplicationDbContextInitializer> logger, ApplicationDbContext context, CancellationToken cancellationToken = default)
+	{
+		var rows = await SeedingUtils.GetResourceAsync<List<AlienSeedDto>>("aliens.json", jsonOptions, cancellationToken);
 
-			var aliens = rows
-				.DistinctBy(x => x.Link)
-				.Select(x =>
+		var aliens = rows
+			.DistinctBy(x => x.Link)
+			.Select(x =>
+			{
+				var (num, den) = ParseCr(x.Cr);
+				return new Alien
 				{
-					var (num, den) = ParseCr(x.Cr);
-					return new Alien
-					{
-						Name = x.Name,
-						Link = x.Link,
-						Type = Clean(x.Type)?.ToLowerInvariant(),
-						Environment = Clean(x.Environment),
-						CrNumerator = num,
-						CrDenominator = den,
-					};
-				});
+					Name = x.Name,
+					Link = x.Link,
+					Type = Clean(x.Type)?.ToLowerInvariant(),
+					Environment = Clean(x.Environment),
+					CrNumerator = num,
+					CrDenominator = den,
+				};
+			});
 
-			context.Aliens.AddRange(aliens);
-		}
+		context.Aliens.AddRange(aliens);
 
 		await context.SaveChangesAsync(cancellationToken);
 	}

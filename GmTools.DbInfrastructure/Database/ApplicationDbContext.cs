@@ -16,6 +16,8 @@ public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options
 
 	public DbSet<Alien> Aliens => Set<Alien>();
 	
+	public DbSet<TerrainType> TerrainTypes => Set<TerrainType>();
+
 	public DbSet<PatronTypeDefinition> PatronTypeDefinitions => Set<PatronTypeDefinition>();
 	public DbSet<InitialFocusDefinition> InitialFocusDefinitions => Set<InitialFocusDefinition>();
 	public DbSet<ProjectDefinition> ProjectDefinitions => Set<ProjectDefinition>();

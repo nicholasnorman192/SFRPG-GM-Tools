@@ -15,6 +15,7 @@ public class Charter : BaseAuditableEntity
 
 	public PatronTypeDefinition PatronType { get; private set; } = null!;
 	public InitialFocusDefinition InitialFocus { get; private set; } = null!;
+	public AppUser Owner { get; private set; } = null!;
 
 	public HashSet<CharterTraitChoice> TraitChoices { get; } = [];
 	public HashSet<CharterHex> Hexes { get; } = [];
